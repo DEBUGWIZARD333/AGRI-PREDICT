@@ -1,0 +1,14 @@
+﻿soil_type,crop_type,irrigation_type,yield_per_acre
+loamy,wheat,drip,4.0
+loamy,wheat,sprinkler,3.5
+loamy,wheat,canal,3.0
+loamy,wheat,none,1.0
+loamy,rice,drip,5.0
+loamy,rice,sprinkler,4.5
+loamy,rice,canal,4.0
+loamy,cotton,drip,3.5
+loamy,cotton,sprinkler,3.0
+loamy,cotton,canal,2.5
+sandy,wheat,drip,3.0
+sandy,rice,drip,3.5
+clay,cotton,canal,2.8
